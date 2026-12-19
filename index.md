@@ -7,11 +7,14 @@ title: Home
 
 Hello! I am a postdoctoral researcher at Stanford University, jointly working with the [Neural Prosthetics Translational Lab](https://nptl.stanford.edu/) and the [Linderman Lab](https://lindermanlab.github.io/). I received my Ph.D. from Columbia University and was advised by Dr. [Liam Paninski](https://scholar.google.com/citations?user=FayXlTYAAAAJ&hl=en). My research focuses on developing data-driven models for neural encoding and decoding, as well as brain–computer interfaces (BCIs). My long-term goal is to uncover how the brain represents abstract thoughts and how these representations give rise to intelligence.
 
-*I enjoy working with people who are passionate about neuroscience and BCI. If you would like to get involved or learn more about my work, feel free to email me.*
+*I enjoy working with people who are passionate about neuroscience and BCI. If you would like to get involved, feel free to email me.*
 
 ### Recent News
 
-<div class="news" markdown="1">
+<div class="news-scroll" markdown="1">
+
+- 12/2026:
+    - 🎉 Our paper [NeuroLens](https://yzhang511.github.io/neurolens/) was accepted at ICLR 2027. It ranked 1st place on the [FALCON benchmark](https://snel-repo.github.io/falcon/) M2 track.
 
 - 6/2026:
     - Invited talk at [Neuralink](https://neuralink.com/): *"Neural Encoding and Decoding at Scale."*
@@ -27,12 +30,6 @@ Hello! I am a postdoctoral researcher at Stanford University, jointly working wi
 
 - 12/2025:
     - Gave a talk at the [UC Davis Neuroprosthetics Lab](https://neuroprosthetics.science/) Journal Club on *"Building scalable and generalizable models for neural encoding and decoding."*
-
-</div>
-
-<details class="news-more">
-<summary>Show older news</summary>
-<div class="news news-scroll" markdown="1">
 
 - 11/2025:
     - Gave a talk at the [Chang Lab](https://changlab.ucsf.edu/) on *"Building scalable and generalizable models for neural encoding and decoding."*
@@ -63,7 +60,6 @@ Hello! I am a postdoctoral researcher at Stanford University, jointly working wi
 
 
 </div>
-</details>
 
 ### Mentorship
 *Co-mentored with Prof. Liam Paninski unless otherwise noted*
