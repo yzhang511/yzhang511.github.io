@@ -14,3 +14,24 @@
   font-size: 14px;
 }
 
+
+// Recent News: older items collapsed into a scrollable box
+.news-more {
+  margin-top: -0.5em;
+  margin-bottom: 1.5em;
+}
+
+.news-more summary {
+  cursor: pointer;
+  color: #267CB9;
+  font-size: 14px;
+}
+
+.news-scroll {
+  max-height: 320px;
+  overflow-y: auto;
+  margin-top: 0.5em;
+  padding: 0.25em 0.75em;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}

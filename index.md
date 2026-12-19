@@ -5,11 +5,13 @@ title: Home
 
 <br>
 
-Hello! I am a postdoctoral researcher at Stanford University, jointly working with the [Neural Prosthetics Translational Lab](https://nptl.stanford.edu/) and the [Linderman Lab](https://lindermanlab.github.io/). I received my Ph.D. from Columbia University and was advised by Dr. [Liam Paninski](https://scholar.google.com/citations?user=FayXlTYAAAAJ&hl=en). My research focuses on developing foundation models for neural encoding and decoding, as well as brain–computer interfaces (BCIs). My long-term goal is to decode the brain's internal representations of the world and uncover the computational principles underlying intelligence.
+Hello! I am a postdoctoral researcher at Stanford University, jointly working with the [Neural Prosthetics Translational Lab](https://nptl.stanford.edu/) and the [Linderman Lab](https://lindermanlab.github.io/). I received my Ph.D. from Columbia University and was advised by Dr. [Liam Paninski](https://scholar.google.com/citations?user=FayXlTYAAAAJ&hl=en). My research focuses on developing data-driven models for neural encoding and decoding, as well as brain–computer interfaces (BCIs). My long-term goal is to uncover how the brain represents abstract thoughts and how these representations give rise to intelligence.
 
-*I enjoy working with people who are passionate about neuroscience and BCI. If you would like to get involved or learn more about my work, feel free to email me anytime.*
+*I enjoy working with people who are passionate about neuroscience and BCI. If you would like to get involved or learn more about my work, feel free to email me.*
 
 ### Recent News
+
+<div class="news" markdown="1">
 
 - 6/2026:
     - Invited talk at [Neuralink](https://neuralink.com/): *"Neural Encoding and Decoding at Scale."*
@@ -25,6 +27,12 @@ Hello! I am a postdoctoral researcher at Stanford University, jointly working wi
 
 - 12/2025:
     - Gave a talk at the [UC Davis Neuroprosthetics Lab](https://neuroprosthetics.science/) Journal Club on *"Building scalable and generalizable models for neural encoding and decoding."*
+
+</div>
+
+<details class="news-more">
+<summary>Show older news</summary>
+<div class="news news-scroll" markdown="1">
 
 - 11/2025:
     - Gave a talk at the [Chang Lab](https://changlab.ucsf.edu/) on *"Building scalable and generalizable models for neural encoding and decoding."*
@@ -54,11 +62,8 @@ Hello! I am a postdoctoral researcher at Stanford University, jointly working wi
     - 🎉 My first-authored paper was accepted at *NeurIPS 2024*: *"Towards a 'universal translator' for neural dynamics at single-cell, single-spike resolution".*
 
 
-### Teaching
-1. *GR 8201 Statistical Analysis of Neural Data* with Prof. Liam Paninski - Guest Lecturer
-    - Neural Encoding and Decoding [[Slides]](https://docs.google.com/presentation/d/1S3o4QMO1jnK5inZ8HvbaZQkLQo5bgKl_ygrx7t5MxHw/edit)
-    - Self-Supervised Learning for Neurofoundation Models [[Slides]](https://docs.google.com/presentation/d/1kJvMGF2kQgXgEfwaAoG-vnMTNWcOWMPYYkwmAo93Qhc/edit?usp=sharing)
-
+</div>
+</details>
 
 ### Mentorship
 *Co-mentored with Prof. Liam Paninski unless otherwise noted*
